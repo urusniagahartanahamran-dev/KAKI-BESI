@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KAKI BESI menyediakan servis welding, fabrication, grill, awning, pagar, staircase dan kerja besi sekitar Nilai 3." />
+  <title>KAKI BESI | Professional Welding & Iron Works</title>
+  <style>
+    :root{
+      --black:#08090b;
+      --dark:#111827;
+      --steel:#2f3a46;
+      --orange:#ff8a00;
+      --yellow:#ffd04a;
+      --silver:#e5e7eb;
+      --white:#ffffff;
+      --muted:#9ca3af;
+      --soft:#f3f4f6;
+      --shadow:0 22px 55px rgba(0,0,0,.22);
+    }
+    *{box-sizing:border-box;user-select:none;-webkit-user-select:none}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--soft);color:#111827;overflow-x:hidden}
+    a{text-decoration:none}
+    img{max-width:100%;pointer-events:none;-webkit-user-drag:none}
+
+    .topbar{background:#050505;color:#fff;padding:10px 18px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;font-size:14px}
+    header{position:sticky;top:0;z-index:99;background:rgba(8,9,11,.94);backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+    .nav{max-width:1200px;margin:auto;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:900;font-size:22px;letter-spacing:1px}
+    .brand-mark{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,var(--orange),var(--yellow));display:flex;align-items:center;justify-content:center;color:#111;font-weight:900;font-size:26px;box-shadow:0 10px 25px rgba(255,138,0,.35)}
+    .navlinks{display:flex;gap:20px;align-items:center;font-weight:800;font-size:15px}
+    .navlinks a{color:#e5e7eb}
+    .navcta{background:linear-gradient(135deg,var(--orange),var(--yellow));color:#111!important;padding:12px 18px;border-radius:40px}
+
+    .hero{position:relative;background:radial-gradient(circle at 75% 20%,rgba(255,138,0,.35),transparent 28%),linear-gradient(135deg,#050505 0%,#111827 58%,#3a2405 100%);color:white;overflow:hidden}
+    .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(135deg,rgba(255,255,255,.06) 0 1px,transparent 1px 70px);opacity:.45}
+    .hero-inner{position:relative;z-index:2;max-width:1200px;margin:auto;padding:85px 18px 75px;display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}
+    .badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:10px 16px;border-radius:50px;font-weight:900;margin-bottom:18px}
+    h1{font-size:clamp(44px,7vw,82px);line-height:.95;margin:0 0 20px;letter-spacing:-2px;text-transform:uppercase}
+    h1 span{color:var(--orange)}
+    .hero p{font-size:19px;line-height:1.7;color:#e5e7eb;max-width:650px;margin:0 0 28px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:50px;padding:15px 24px;font-weight:900;font-size:16px}
+    .btn-primary{background:linear-gradient(135deg,var(--orange),var(--yellow));color:#111}
+    .btn-outline{border:2px solid rgba(255,255,255,.35);color:white}
+    .hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:34px;padding:28px;box-shadow:var(--shadow);backdrop-filter:blur(10px)}
+    .weld-icon{height:260px;border-radius:28px;background:linear-gradient(135deg,#1f2937,#020617);display:flex;align-items:center;justify-content:center;font-size:110px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+    .quick{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+    .quick div{background:rgba(255,255,255,.12);border-radius:18px;padding:16px;text-align:center;font-weight:900}.quick b{display:block;color:var(--yellow);font-size:26px;margin-bottom:4px}
+
+    .section{max-width:1200px;margin:auto;padding:70px 18px}.head{text-align:center;max-width:800px;margin:0 auto 38px}.eyebrow{color:var(--orange);font-weight:900;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px}.section h2{font-size:clamp(32px,4vw,50px);margin:0 0 14px;color:#111827}.head p{color:#6b7280;font-size:17px;line-height:1.7}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:white;border-radius:28px;padding:28px;box-shadow:0 18px 45px rgba(0,0,0,.12);position:relative;overflow:hidden}.card::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--orange),var(--yellow))}.icon{width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,var(--dark),var(--steel));color:var(--yellow);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px}.card h3{font-size:24px;margin:0 0 12px;color:#111827}.card p,.card li{color:#4b5563;line-height:1.65;font-size:15px}.card ul{padding-left:18px;margin-bottom:0}
+
+    .why{background:linear-gradient(135deg,#08090b,#1f2937);color:white}.why .section h2{color:white}.why .head p{color:#d1d5db}.features{display:grid;grid-template-columns:1fr 1fr;gap:24px}.feature-box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:30px;padding:30px;box-shadow:var(--shadow)}.feature{display:grid;grid-template-columns:48px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.12)}.feature:last-child{border-bottom:0}.check{width:48px;height:48px;border-radius:50%;background:rgba(255,138,0,.18);color:var(--yellow);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px}.feature h4{margin:0 0 5px;color:white;font-size:19px}.feature p{margin:0;color:#d1d5db;line-height:1.55}
+
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.gallery-item{min-height:190px;border-radius:24px;background:linear-gradient(135deg,#111827,#374151);color:white;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:var(--shadow);position:relative;overflow:hidden}.gallery-item::before{content:"⚙";position:absolute;right:18px;top:12px;color:rgba(255,208,74,.25);font-size:58px}.gallery-item strong{font-size:21px}.gallery-item span{color:#d1d5db;margin-top:6px}
+
+    .booking{background:linear-gradient(135deg,#111827,#3a2405);border-radius:38px;color:white;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:28px;box-shadow:var(--shadow)}.booking h2{color:white;margin-top:0}.booking p{color:#e5e7eb;line-height:1.7}.form{background:white;border-radius:28px;padding:24px;color:#111827}.form label{font-weight:900;font-size:14px;display:block;margin-bottom:7px}.form input,.form select,.form textarea{width:100%;padding:13px 14px;border:1px solid #d1d5db;border-radius:14px;margin-bottom:12px;font-size:15px;user-select:auto;-webkit-user-select:auto}.form textarea{height:90px;resize:vertical}.form button{width:100%;background:linear-gradient(135deg,var(--orange),var(--yellow));color:#111;border:0;border-radius:16px;padding:15px;font-weight:900;font-size:16px;cursor:pointer}
+
+    .faq{max-width:900px;margin:auto}details{background:white;border-radius:18px;padding:18px 22px;margin-bottom:12px;box-shadow:0 8px 24px rgba(0,0,0,.08)}summary{cursor:pointer;font-weight:900;color:#111827;font-size:18px}details p{color:#6b7280;line-height:1.65}
+    .cta{background:linear-gradient(90deg,var(--orange),var(--yellow));padding:24px 18px;text-align:center;color:#111;font-weight:900;font-size:clamp(22px,3vw,34px)}
+    footer{background:#050505;color:white;padding:42px 18px 18px}.footer-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}footer h3{margin-top:0;color:var(--yellow)}footer p,footer li{color:#d1d5db;line-height:1.7}footer ul{padding-left:18px}.copyright{max-width:1200px;margin:28px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);color:#9ca3af;font-size:13px;text-align:center}
+    .float-wa{position:fixed;right:18px;bottom:18px;z-index:120;background:#21c45d;color:white;width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 15px 35px rgba(33,196,93,.35);border:4px solid white}
+    @media(max-width:950px){.navlinks{display:none}.hero-inner,.booking,.features{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.footer-inner{grid-template-columns:1fr}}
+    @media(max-width:620px){.topbar{gap:10px;font-size:12px}.hero-inner{padding:52px 18px}.cards,.gallery{grid-template-columns:1fr}.quick{grid-template-columns:1fr}.booking{padding:24px;border-radius:28px}.section{padding:48px 18px}}
+  </style>
+</head>
+<body oncontextmenu="return false" ondragstart="return false" onselectstart="return false">
+  <a class="float-wa" href="https://wa.me/60199482928?text=Assalamualaikum%20KAKI%20BESI,%20saya%20nak%20tanya%20servis%20welding" aria-label="WhatsApp">☎</a>
+
+  <div class="topbar">
+    <span>📍 Nilai 3 & kawasan sekitar</span>
+    <span>☎ 019-948 2928</span>
+    <span>Welding • Fabrication • Iron Works</span>
+  </div>
+
+  <header>
+    <nav class="nav">
+      <a href="#home" class="brand"><div class="brand-mark">KB</div><span>KAKI BESI</span></a>
+      <div class="navlinks">
+        <a href="#servis">Servis</a><a href="#kelebihan">Kelebihan</a><a href="#galeri">Galeri</a><a href="#booking">Booking</a><a href="#faq">FAQ</a><a class="navcta" href="https://wa.me/60199482928">WhatsApp</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <div class="badge">🔥 Professional Welding & Iron Works</div>
+          <h1>KAKI <span>BESI</span></h1>
+          <p>Servis welding, fabrication dan kerja besi untuk rumah, kedai, kilang dan projek kecil sekitar Nilai 3. Kerja kemas, kukuh dan tahan lama.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://wa.me/60199482928?text=Assalamualaikum%20KAKI%20BESI,%20saya%20nak%20quotation%20kerja%20besi">Minta Quotation</a>
+            <a class="btn btn-outline" href="tel:0199482928">Call 019-948 2928</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="weld-icon">👨‍🏭</div>
+          <div class="quick"><div><b>01</b>Welding</div><div><b>02</b>Repair</div><div><b>03</b>Custom</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servis" class="section">
+      <div class="head"><div class="eyebrow">Servis Kami</div><h2>Kerja besi lengkap ikut keperluan pelanggan</h2><p>Kami menyediakan kerja welding dan fabrication untuk kegunaan rumah kediaman, premis perniagaan dan projek custom.</p></div>
+      <div class="cards">
+        <div class="card"><div class="icon">🚪</div><h3>Grill, Gate & Railing</h3><p>Pembuatan dan repair grill tingkap, pagar, railing tangga dan pintu besi.</p><ul><li>Design custom</li><li>Material kukuh</li><li>Kerja kemas</li></ul></div>
+        <div class="card"><div class="icon">🏠</div><h3>Awning & Struktur</h3><p>Kerja awning, rangka bumbung, bracket dan struktur besi ringan.</p><ul><li>Rumah & kedai</li><li>Ukuran tapak</li><li>Cadangan design</li></ul></div>
+        <div class="card"><div class="icon">🔧</div><h3>Repair Welding</h3><p>Repair besi patah, retak, tercabut, pagar rosak dan kerja welding kecemasan.</p><ul><li>Pemeriksaan kerosakan</li><li>Welding semula</li><li>Finishing kemas</li></ul></div>
+        <div class="card"><div class="icon">🪜</div><h3>Staircase & Platform</h3><p>Pembuatan tangga besi, platform, rak industri dan tapak mesin.</p><ul><li>Custom measurement</li><li>Heavy duty</li><li>Safety first</li></ul></div>
+        <div class="card"><div class="icon">🧰</div><h3>Custom Fabrication</h3><p>Tempahan kerja besi mengikut idea, ruang dan bajet pelanggan.</p><ul><li>Meja besi</li><li>Frame besi</li><li>Rak custom</li></ul></div>
+        <div class="card"><div class="icon">🎨</div><h3>Finishing & Cat</h3><p>Kerja grinding, anti-rust, cat asas dan finishing untuk tahan lebih lama.</p><ul><li>Anti-karat</li><li>Cat semula</li><li>Kemas & bersih</li></ul></div>
+      </div>
+    </section>
+
+    <section id="kelebihan" class="why">
+      <div class="section">
+        <div class="head"><div class="eyebrow">Kenapa Pilih KAKI BESI</div><h2>Kukuh, kemas dan boleh dipercayai</h2><p>Setiap kerja dibuat dengan fokus kepada ketahanan, keselamatan dan hasil akhir yang nampak profesional.</p></div>
+        <div class="features">
+          <div class="feature-box">
+            <div class="feature"><div class="check">✓</div><div><h4>Ukuran Tapak</h4><p>Kerja dibuat ikut keadaan sebenar lokasi supaya lebih tepat dan kemas.</p></div></div>
+            <div class="feature"><div class="check">✓</div><div><h4>Material Sesuai</h4><p>Cadangan material mengikut fungsi, bajet dan ketahanan yang diperlukan.</p></div></div>
+            <div class="feature"><div class="check">✓</div><div><h4>Kerja Kemas</h4><p>Finishing lebih rapi untuk nampak profesional dan selamat digunakan.</p></div></div>
+          </div>
+          <div class="feature-box">
+            <div class="feature"><div class="check">✓</div><div><h4>Harga Berpatutan</h4><p>Sebut harga jelas selepas semakan ukuran dan jenis kerja.</p></div></div>
+            <div class="feature"><div class="check">✓</div><div><h4>Custom Design</h4><p>Boleh buat mengikut design pelanggan atau cadangan daripada kami.</p></div></div>
+            <div class="feature"><div class="check">✓</div><div><h4>Servis Nilai 3</h4><p>Mudah berurusan untuk pelanggan sekitar Nilai, Seremban dan kawasan berdekatan.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri" class="section">
+      <div class="head"><div class="eyebrow">Kategori Kerja</div><h2>Contoh kerja yang boleh ditempah</h2></div>
+      <div class="gallery">
+        <div class="gallery-item"><strong>Grill Rumah</strong><span>Tingkap, pintu & keselamatan</span></div>
+        <div class="gallery-item"><strong>Pagar Besi</strong><span>Sliding gate & swing gate</span></div>
+        <div class="gallery-item"><strong>Awning</strong><span>Rangka besi & bumbung</span></div>
+        <div class="gallery-item"><strong>Rak Custom</strong><span>Rumah, stor & kedai</span></div>
+      </div>
+    </section>
+
+    <section id="booking" class="section">
+      <div class="booking">
+        <div><div class="eyebrow" style="color:#ffd04a">Booking / Quotation</div><h2>Dapatkan quotation kerja besi anda</h2><p>Isi borang ringkas ini. Maklumat akan terus dibuka dalam WhatsApp untuk memudahkan perbincangan harga dan ukuran.</p><p><strong>☎ 019-948 2928</strong><br>📍 Danish At Iron Work Nilai 3</p></div>
+        <form class="form" id="bookingForm">
+          <label>Nama</label><input id="nama" type="text" placeholder="Contoh: Encik Amran" required />
+          <label>Lokasi</label><input id="lokasi" type="text" placeholder="Contoh: Nilai 3 / Seremban / Semenyih" required />
+          <label>Jenis Kerja</label><select id="servis" required><option value="Grill / Gate / Railing">Grill / Gate / Railing</option><option value="Awning / Struktur Besi">Awning / Struktur Besi</option><option value="Repair Welding">Repair Welding</option><option value="Custom Fabrication">Custom Fabrication</option><option value="Lain-lain kerja besi">Lain-lain kerja besi</option></select>
+          <label>Maklumat Tambahan</label><textarea id="mesej" placeholder="Contoh: nak buat grill tingkap 4 panel, lokasi Nilai..."></textarea>
+          <button type="submit">Hantar ke WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="head"><div class="eyebrow">FAQ</div><h2>Soalan biasa pelanggan</h2></div>
+      <div class="faq">
+        <details><summary>Boleh datang ukur di rumah atau tapak?</summary><p>Ya, untuk kerja custom kami boleh buat semakan ukuran tapak mengikut lokasi dan slot yang tersedia.</p></details>
+        <details><summary>Harga kerja besi dikira macam mana?</summary><p>Harga bergantung kepada ukuran, jenis material, design, ketebalan besi, finishing dan lokasi kerja.</p></details>
+        <details><summary>Boleh repair pagar atau grill lama?</summary><p>Boleh. Kami boleh semak keadaan kerosakan dahulu sebelum cadangkan repair atau tukar bahagian tertentu.</p></details>
+        <details><summary>Ada buat design custom?</summary><p>Ya, pelanggan boleh bagi contoh gambar atau idea. Kami akan cadangkan design yang sesuai dengan bajet dan ruang.</p></details>
+      </div>
+    </section>
+    <div class="cta">Nak kerja besi kukuh & kemas? Hubungi 019-948 2928</div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div><h3>KAKI BESI</h3><p>Professional Welding & Iron Works. Dimiliki oleh Danish At Iron Work Nilai 3.</p><p><strong>Kukuh • Kemas • Dipercayai</strong></p></div>
+      <div><h3>Servis</h3><ul><li>Welding</li><li>Grill & Gate</li><li>Awning</li><li>Custom Fabrication</li></ul></div>
+      <div><h3>Hubungi</h3><p>☎ 019-948 2928<br>📍 Nilai 3 & kawasan sekitar<br>WhatsApp untuk quotation.</p></div>
+    </div>
+    <div class="copyright">© KAKI BESI. Maklumat laman ini dilindungi. Tidak dibenarkan salin atau muat turun tanpa kebenaran.</div>
+  </footer>
+
+  <script>
+    document.getElementById('bookingForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const nama=encodeURIComponent(document.getElementById('nama').value);
+      const lokasi=encodeURIComponent(document.getElementById('lokasi').value);
+      const servis=encodeURIComponent(document.getElementById('servis').value);
+      const mesej=encodeURIComponent(document.getElementById('mesej').value);
+      const text=`Assalamualaikum KAKI BESI,%0A%0ANama: ${nama}%0ALokasi: ${lokasi}%0AJenis Kerja: ${servis}%0AMaklumat: ${mesej}%0A%0ASaya nak quotation kerja besi.`;
+      window.open(`https://wa.me/60199482928?text=${text}`,'_blank');
+    });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='F12'||(e.ctrlKey&&['u','s','c'].includes(e.key.toLowerCase()))||(e.ctrlKey&&e.shiftKey&&['i','j'].includes(e.key.toLowerCase()))){
+        e.preventDefault();alert('Maaf, maklumat ini tidak dibenarkan untuk disalin atau dimuat turun.');
+      }
+    });
+  </script>
+</body>
+</html>
